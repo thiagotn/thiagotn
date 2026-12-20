@@ -1,0 +1,33 @@
+name: Atualiza posts do blog
+
+on:
+  schedule:
+    - cron: "17 9 * * *" # todo dia, 06:17 em São Paulo
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/render.py"]
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/render.py --out terminal.svg
+      - name: Commit se mudou
+        run: |
+          if git diff --quiet terminal.svg; then
+            echo "Sem posts novos."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add terminal.svg
+          git commit -m "chore: atualiza posts do blog no terminal"
+          git push

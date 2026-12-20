@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="860" height="334" viewBox="0 0 860 334" role="img" aria-label="Terminal: whoami thiago nogueira, thiagotn.com; últimos posts do blog: Resumo: Cerre os dentes e publique (Sean Goedecke); Resumo: Anthropic elimina entrevistas de código — o que muda no processo seletivo (The Pragmatic Engineer); Resumo: Como ser um bom engenheiro na era da IA (Ryan Peterman, com Mitchell Hashimoto)">
+<style>
+text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; white-space: pre; }
+.cur { animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .cur { animation: none; } }
+</style>
+<rect width="860" height="334" rx="10" fill="#0d1117"/>
+<path d="M10 0H850a10 10 0 0 1 10 10V40H0V10A10 10 0 0 1 10 0Z" fill="#161b22"/>
+<line x1="0" y1="40" x2="860" y2="40" stroke="#30363d"/>
+<circle cx="22" cy="20" r="6" fill="#484f58"/><circle cx="42" cy="20" r="6" fill="#484f58"/><circle cx="62" cy="20" r="6" fill="#484f58"/>
+<text x="84" y="24" fill="#8b949e" style="font-size:12px">thiago@homelab: ~</text>
+<text y="84"><tspan x="28.0" fill="#7ee787">$ </tspan><tspan fill="#e6edf3">whoami</tspan></text>
+<text y="108"><tspan x="28.0" fill="#e6edf3">thiago nogueira · </tspan><tspan fill="#79c0ff">thiagotn.com</tspan></text>
+<text y="144"><tspan x="28.0" fill="#7ee787">$ </tspan><tspan fill="#e6edf3">tail -3 ~/blog/posts  </tspan><tspan fill="#8b949e"># atualizado por GitHub Action</tspan></text>
+<text y="168"><tspan x="28.0" fill="#8b949e">19 dez 2026</tspan><tspan x="137.2" fill="#79c0ff">Resumo: Cerre os dentes e publique (Sean Goedecke)</tspan></text>
+<text y="192"><tspan x="28.0" fill="#8b949e">17 dez 2026</tspan><tspan x="137.2" fill="#79c0ff">Resumo: Anthropic elimina entrevistas de código — o que muda no processo seletivo</tspan></text>
+<text y="216"><tspan x="137.2" fill="#79c0ff">(The Pragmatic Engineer)</tspan></text>
+<text y="240"><tspan x="28.0" fill="#8b949e">16 dez 2026</tspan><tspan x="137.2" fill="#79c0ff">Resumo: Como ser um bom engenheiro na era da IA (Ryan Peterman, com Mitchell</tspan></text>
+<text y="264"><tspan x="137.2" fill="#79c0ff">Hashimoto)</tspan></text>
+<text y="300"><tspan x="28.0" fill="#7ee787">$ </tspan><tspan fill="#e6edf3">open apps.thiagotn.com </tspan><tspan class="cur" fill="#e6edf3">█</tspan></text>
+</svg>
